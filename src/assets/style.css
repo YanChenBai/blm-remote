@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+    themes: blm-light --default, blm-light --prefersdark;
+}
+
+@plugin "daisyui/theme" {
+    name: "blm-dark";
+    default: true;
+    prefersdark: true;
+    color-scheme: "dark";
+    --root-bg: #090A0D;
+    --color-base-100: #090A0D;
+    --color-base-200: #161617;
+    --color-base-300: #252526;
+    --color-base-content: oklch(87.609% 0 0);
+    --color-primary: #E2588D;
+    --color-primary-content: oklch(100% 0 0);
+    --color-secondary: oklch(35% 0 0);
+    --color-secondary-content: oklch(100% 0 0);
+    --color-accent: oklch(35% 0 0);
+    --color-accent-content: oklch(100% 0 0);
+    --color-neutral: oklch(35% 0 0);
+    --color-neutral-content: oklch(100% 0 0);
+    --color-info: oklch(59.042% 0.21374 266.065);
+    --color-info-content: oklch(89.04% 0.062 264.052);
+    --color-success: oklch(0.696 0.177 162.5);
+    --color-success-content: oklch(90.395% 0.035 142.495);
+    --color-warning: oklch(0.769 0.141 70.1);
+    --color-warning-content: oklch(90.395% 0.035 142.495);
+    --color-error: oklch(65.446% 0.16845 22.062);
+    --color-error-content: oklch(90.395% 0.035 142.495);
+    --radius-selector: 1rem;
+    --radius-field: 0.5rem;
+    --radius-box: 1rem;
+    --size-selector: 0.25rem;
+    --size-field: 0.25rem;
+    --border: 1px;
+    --depth: 1;
+    --noise: 0;
+}
+
+@utility flex-center {
+    @apply flex items-center justify-center;
+}
+
+
+@utility text-md {
+    font-size: 0.875rem;
+}
+
+:root {
+    --sat: env(safe-area-inset-top);
+    --sab: env(safe-area-inset-bottom);
+}
+
+body {
+    overflow: hidden;
+    font-family: 'HarmonyOS Sans';
+}
+
+.menu-border {
+    @apply rounded-xl bg-base-100 border border-base-300;
+}
+
+.menu-border li button,
+.menu-border li a,
+.menu-border .menu-active {
+    @apply active:cursor-pointer
+}
+
+.input {
+    @apply outline-none border-[1.5px] transition-[border] hover:border-primary focus-within:border-primary focus:border-primary;
+}
+
+.textarea {
+    @apply outline-none border-[1.5px] transition-[border] hover:border-primary focus-within:border-primary focus:border-primary;
+}
